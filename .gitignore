@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.exe
+*.out
+*.log
+*.zip
+.vscode/
+.idea/
